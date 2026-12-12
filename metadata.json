@@ -1,0 +1,6 @@
+{
+  "name": "SHA-Зертхана",
+  "description": "SHA тобының криптографиялық хэш-функцияларын зерттеу, деректер тұтастығын бақылау, лавиналық эффект және өнімділікті талдау жүйесі.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
